@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة conllu للغة APL
 
 مكتبة conllu للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `conllu`.
